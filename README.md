@@ -23,7 +23,6 @@ class Developer:
     name = "Rivo Rumadi"
     title = "ML Engineer & Software Engineer"
     location = "Jakarta, ID"
-    current_quest = "Computer Science Undergraduate"
     
     skills = {
         "ml":       ["Deep Learning", "Computer Vision", "NLP"],
