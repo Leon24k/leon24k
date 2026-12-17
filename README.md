@@ -49,7 +49,7 @@ class Developer:
 
 </div>
 
-## 🎯 2026 Goals
+## 🎯 2026 Goals (Achieved)
 
 - [✅] Complete CS degree
 - [✅] Keep Learning AI
